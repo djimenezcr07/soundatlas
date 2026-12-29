@@ -1,0 +1,258 @@
+[
+  {
+    "id": 134790,
+    "name": "Tame Impala",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/879015e713cc6ad6ffaeec154c027505/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 130876272,
+        "title": "The Slow Rush",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/d8eb61bd4becf79a602a75b69eebde7d/500x500-000000-80-0-0.jpg",
+        "date": "2020-02-14",
+        "type": "album"
+      },
+      {
+        "id": 10709540,
+        "title": "Currents",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/de5b9b704cd4ec36f8bf49beb3e17ba2/500x500-000000-80-0-0.jpg",
+        "date": "2015-07-17",
+        "type": "album"
+      },
+      {
+        "id": 5946143,
+        "title": "Lonerism",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/9fe30ce99ef17cb1250bef071f15ccee/500x500-000000-80-0-0.jpg",
+        "date": "2012-10-09",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 4050205,
+    "name": "The Weeknd",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/581693b4724a7fcfa754455101e13a44/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 285758422,
+        "title": "Dawn FM",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/478a544d29275755b3b8f7b4a1fd7a3c/500x500-000000-80-0-0.jpg",
+        "date": "2022-01-07",
+        "type": "album"
+      },
+      {
+        "id": 137272602,
+        "title": "After Hours",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/500x500-000000-80-0-0.jpg",
+        "date": "2020-03-20",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 9635624,
+    "name": "Billie Eilish",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/8eab1a9a644889aabaca1e193e05f984/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 586786102,
+        "title": "HIT ME HARD AND SOFT",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/500x500-000000-80-0-0.jpg",
+        "date": "2024-05-17",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 10583405,
+    "name": "Bad Bunny",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/044a3f315b041864887a8dd8709e6926/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 316164367,
+        "title": "Un Verano Sin Ti",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/b29d1070377b784384c2456093f96a66/500x500-000000-80-0-0.jpg",
+        "date": "2022-05-06",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 5531258,
+    "name": "SZA",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/8ced041da2bed70d5715f0860956169b/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 383703577,
+        "title": "SOS",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/500x500-000000-80-0-0.jpg",
+        "date": "2022-12-09",
+        "type": "album"
+      },
+      {
+        "id": 42724001,
+        "title": "Ctrl",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/c2431a6ddfeaaea69562b7448e82d714/500x500-000000-80-0-0.jpg",
+        "date": "2017-06-09",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 525046,
+    "name": "Kendrick Lamar",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/be0a7c550567f4af0ed202d7235b74d6/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 673968231,
+        "title": "GNX",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/da5256ff8cacfe9ad90521f6e3792259/500x500-000000-80-0-0.jpg",
+        "date": "2024-11-22",
+        "type": "album"
+      },
+      {
+        "id": 39949511,
+        "title": "DAMN.",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/7ce6b8452fae425557067db6e6a1cad5/500x500-000000-80-0-0.jpg",
+        "date": "2017-04-14",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 8706544,
+    "name": "Dua Lipa",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/877872aaf75694f11d53c318700ab2b5/500x500-000000-80-0-0.jpg",
+    "albums": []
+  },
+  {
+    "id": 27,
+    "name": "Daft Punk",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/638e69b9caaf9f9f3f8826febea7b543/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 6575789,
+        "title": "Random Access Memories",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/311bba0fc112d15f72c8b5a65f0456c1/500x500-000000-80-0-0.jpg",
+        "date": "2013-05-17",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 1182,
+    "name": "Arctic Monkeys",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/6c03e4c7c36800897fd468633286db24/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 364187517,
+        "title": "The Car",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/1f137dac0e31b896d5350742b4365f07/500x500-000000-80-0-0.jpg",
+        "date": "2022-10-21",
+        "type": "album"
+      },
+      {
+        "id": 6899610,
+        "title": "AM",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/64e54e307bd5e2bdb27ffeb662fd910d/500x500-000000-80-0-0.jpg",
+        "date": "2013-09-06",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 12246,
+    "name": "Taylor Swift",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/cc2495870fe1a792ad0cdb05501ad5ec/500x500-000000-80-0-0.jpg",
+    "albums": []
+  },
+  {
+    "id": 399,
+    "name": "Radiohead",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/0d58cfbc90f2e776608bcdc0c45a4711/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 14880659,
+        "title": "In Rainbows",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/a175af9b7d329bc678cb4d26fc13d6de/500x500-000000-80-0-0.jpg",
+        "date": "2007-12-28",
+        "type": "album"
+      },
+      {
+        "id": 14879699,
+        "title": "OK Computer",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg",
+        "date": "1997-06-17",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Gorillaz",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/ebbb1c133ed0220c714b9ed5d254561f/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 502723,
+        "title": "Plastic Beach",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/4ddf15e6d4fa3cf61fdc8271cdec4815/500x500-000000-80-0-0.jpg",
+        "date": "2010-03-03",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 554792,
+    "name": "ROSALÍA",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/96636156440182f1e7db3f77d39e6545/500x500-000000-80-0-0.jpg",
+    "albums": []
+  },
+  {
+    "id": 1350335,
+    "name": "Frank Ocean",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/882155c08dc31d6464d6d580083c968c/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 104660202,
+        "title": "Blonde",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/f798a866107715dd6dc1049e498ce21f/500x500-000000-80-0-0.jpg",
+        "date": "2016-08-20",
+        "type": "album"
+      },
+      {
+        "id": 9908666,
+        "title": "channel ORANGE",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/519400e29d268f449cf00af879e71af6/500x500-000000-80-0-0.jpg",
+        "date": "2012-01-01",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 1424821,
+    "name": "Lana Del Rey",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/8994d3be1a59a72f887f1f8afd2d4c6c/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 1503218,
+        "title": "Born To Die",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/4c2c6143c3e83a01ea73517c57d1d138/500x500-000000-80-0-0.jpg",
+        "date": "2012-01-27",
+        "type": "album"
+      }
+    ]
+  },
+  {
+    "id": 429675,
+    "name": "Bruno Mars",
+    "photo": "https://cdn-images.dzcdn.net/images/artist/90f0b5b11df4f87ee878f38569b5995b/500x500-000000-80-0-0.jpg",
+    "albums": [
+      {
+        "id": 14581500,
+        "title": "24K Magic",
+        "cover": "https://cdn-images.dzcdn.net/images/cover/012b27906b430a37ec1d8f793d5c4fa6/500x500-000000-80-0-0.jpg",
+        "date": "2016-11-18",
+        "type": "album"
+      }
+    ]
+  }
+]
